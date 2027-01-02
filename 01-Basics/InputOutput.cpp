@@ -11,7 +11,8 @@ int main() {
     int age;
 
     cout << "Enter your name: ";
-    getline(cin >> ws, name);
+    //getline(cin >> ws, name);
+    cin >> name;
     cout << "Enter your age: ";
     cin >> age;
 
